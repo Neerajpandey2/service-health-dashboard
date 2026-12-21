@@ -10,8 +10,8 @@ across 8 services. It answers three questions quickly: **Is anything broken? Is 
 You need **Python 3.10+** and **Node.js 20.19+** installed. Nothing else: no database, no Docker, no API keys.
 
 ```bash
-git clone https://github.com/neerajpandey2/pulseops.git
-cd pulseops
+git clone https://github.com/neerajpandey2/service-health-dashboard.git
+cd service-health-dashboard
 ```
 
 Then run **one** command:

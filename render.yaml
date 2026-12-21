@@ -4,7 +4,7 @@
 # Free web services sleep after 15 idle minutes; the first request after that takes about a minute.
 services:
   - type: web
-    name: pulseops
+    name: service-health-dashboard
     runtime: python
     plan: free
     buildCommand: pip install -r backend/requirements.txt && npm --prefix frontend ci && npm --prefix frontend run build
