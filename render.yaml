@@ -1,0 +1,19 @@
+# Render Blueprint for the live demo: one free Python web service.
+# FastAPI serves both the API (/api/*) and the built dashboard (/) from the same URL,
+# so no CORS or API-URL configuration is needed.
+# Free web services sleep after 15 idle minutes; the first request after that takes about a minute.
+services:
+  - type: web
+    name: pulseops
+    runtime: python
+    plan: free
+    buildCommand: pip install -r backend/requirements.txt && npm --prefix frontend ci && npm --prefix frontend run build
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: VITE_HOSTING_NOTE
+        value: Render's free plan
