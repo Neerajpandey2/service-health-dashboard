@@ -1,6 +1,6 @@
 # PulseOps — Service Health & Cost Command Center
 
-**Live demo:** _link added after deploy_ (Render free plan: after 15 idle minutes the first load takes about a minute).
+**Live demo:** https://service-health-dashboard-cz4u.onrender.com (Render free plan: after 15 idle minutes the first load takes about a minute).
 
 A one-page dashboard for an operations lead who has ten minutes each morning to review 30 days of usage
 across 8 services. It answers three questions quickly: **Is anything broken? Is anything getting worse? Where is the money going?**
